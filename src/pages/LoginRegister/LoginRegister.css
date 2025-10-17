@@ -1,0 +1,113 @@
+.login-register-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.login-register-container h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.login-register-container hr {
+  margin: 15px 0 30px;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.error-msg {
+  color: red;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.forms-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  flex-wrap: wrap; /* يضمن إنهم يكسروا لتحت لو مفيش مساحة */
+}
+
+.form-box {
+  flex: 1;
+  min-width: 320px; /* عشان مايصغروش أوي */
+  border: 1px solid #ccc;
+  padding: 25px;
+  background: #fafafa;
+  margin: 10px 0;
+}
+
+.form-box h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.form-box label {
+  margin: 12px 0 6px;
+  font-size: 15px;
+  font-weight: bold;
+  display: block;
+}
+
+.form-box input {
+  padding: 12px;
+  border: 1px solid #aaa;
+  font-size: 15px;
+  margin-bottom: 12px;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.btn {
+  padding: 14px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 15px;
+  border-radius: 4px;
+}
+
+.black-btn {
+  background: black;
+  color: white;
+  width: 100%;
+}
+
+.black-btn:hover {
+  background: #333;
+}
+
+@media (max-width: 768px) {
+  .forms-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-box {
+    width: 100%;
+  }
+
+  .login-register-container h2 {
+    font-size: 22px;
+  }
+
+  .form-box h3 {
+    font-size: 18px;
+  }
+
+  .form-box input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

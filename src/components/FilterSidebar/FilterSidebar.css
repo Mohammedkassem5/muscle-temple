@@ -1,0 +1,45 @@
+.filter-sidebar6 {
+  padding: 0.5rem 0;
+  max-width: 250px;
+  margin: 0 auto; 
+}
+
+.sidebar-title6 {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.filter-group6 {
+  margin-bottom: 1rem;
+}
+
+.filter-group6 h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+
+.filter-options6 label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.price-range6 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #000;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .filter-sidebar6 {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "whey-100",
+    "name": "Gold Standard 100% Whey",
+    "brand": "Optimum Nutrition",
+    "description": "Supports muscle recovery with 24g protein per serving and 5.5g BCAAs.",
+    "price": 2499,
+    "currency": "EGP",
+    "rating": 4.7,
+    "reviewsCount": 1578,
+    "ratingSnapshot": { "5": 1307, "4": 151, "3": 56, "2": 17, "1": 47 },
+    "type": "Powder",
+    "category": "Protein",
+    "flavors": ["Extreme Milk Chocolate", "Vanilla Ice Cream", "Strawberry"],
+    "images": [
+      "/images/products/whey-front.jpg",
+      "/images/products/whey-side.jpg",
+      "/images/products/whey-scoop.jpg"
+    ],
+    "benefits": [
+      "24g protein per serving",
+      "5.5g BCAAs for recovery",
+      "Gluten free",
+      "Banned substance tested"
+    ],
+    "suggestedUse": "Mix one scoop with 200 ml of water or milk after training.",
+    "nutritionalInfo": {
+      "servingSize": "30g (1 scoop)",
+      "protein": 24,
+      "carbs": 3,
+      "fat": 1,
+      "calories": 120
+    },
+    "formats": [
+      { "sku": "WHEY2LB_CHOC", "flavor": "Extreme Milk Chocolate", "size": 2, "unit": "lb", "servings": 29, "price": 1999, "stock": 35 },
+      { "sku": "WHEY5LB_CHOC", "flavor": "Extreme Milk Chocolate", "size": 5, "unit": "lb", "servings": 74, "price": 3399, "stock": 18 },
+      { "sku": "WHEY5LB_VAN",  "flavor": "Vanilla Ice Cream",     "size": 5, "unit": "lb", "servings": 74, "price": 3399, "stock": 14 },
+      { "sku": "WHEY5LB_STR",  "flavor": "Strawberry",             "size": 5, "unit": "lb", "servings": 74, "price": 3399, "stock": 9 }
+    ],
+    "stockByFlavor": {
+      "Extreme Milk Chocolate": 53,
+      "Vanilla Ice Cream": 14,
+      "Strawberry": 9
+    },
+    "stock": 76
+  },
+  {
+    "id": "casein-100",
+    "name": "Gold Standard 100% Casein",
+    "brand": "Optimum Nutrition",
+    "description": "Slow-digesting protein to support overnight muscle recovery.",
+    "price": 2199,
+    "currency": "EGP",
+    "rating": 4.6,
+    "reviewsCount": 820,
+    "ratingSnapshot": { "5": 520, "4": 190, "3": 70, "2": 25, "1": 15 },
+    "type": "Powder",
+    "category": "Protein",
+    "flavors": ["Chocolate Supreme", "Cookies & Cream"],
+    "images": [
+      "/images/products/casein-front.jpg",
+      "/images/products/casein-side.jpg"
+    ],
+    "benefits": [
+      "24g protein per serving",
+      "Digests slowly to reduce overnight muscle breakdown",
+      "Gluten free"
+    ],
+    "suggestedUse": "Mix one scoop with 250 ml water or milk before sleep.",
+    "nutritionalInfo": {
+      "servingSize": "33g (1 scoop)",
+      "protein": 24,
+      "carbs": 4,
+      "fat": 1,
+      "calories": 120
+    },
+    "formats": [
+      { "sku": "CASEIN2LB_CHOC", "flavor": "Chocolate Supreme",    "size": 2, "unit": "lb", "servings": 27, "price": 1990, "stock": 22 },
+      { "sku": "CASEIN4LB_CHOC", "flavor": "Chocolate Supreme",    "size": 4, "unit": "lb", "servings": 54, "price": 3190, "stock": 12 },
+      { "sku": "CASEIN4LB_COOK", "flavor": "Cookies & Cream",      "size": 4, "unit": "lb", "servings": 54, "price": 3190, "stock": 10 }
+    ],
+    "stockByFlavor": {
+      "Chocolate Supreme": 34,
+      "Cookies & Cream": 10
+    },
+    "stock": 44
+  },
+  {
+    "id": "creatine-powder",
+    "name": "Micronized Creatine Powder",
+    "brand": "Optimum Nutrition",
+    "description": "Supports strength and power with pure creatine monohydrate.",
+    "price": 899,
+    "currency": "EGP",
+    "rating": 4.8,
+    "reviewsCount": 1260,
+    "ratingSnapshot": { "5": 900, "4": 240, "3": 80, "2": 25, "1": 15 },
+    "type": "Powder",
+    "category": "Creatine",
+    "flavors": ["Unflavored"],
+    "images": ["/images/products/creatine-front.jpg"],
+    "benefits": [
+      "5g pure creatine per serving",
+      "Micronized for easy mixing",
+      "Increases strength"
+    ],
+    "suggestedUse": "Take one serving (1 scoop) with 200 ml water after training.",
+    "nutritionalInfo": {
+      "servingSize": "5g (1 scoop)",
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "calories": 0
+    },
+    "formats": [
+      { "sku": "CR300G", "flavor": "Unflavored", "size": 300, "unit": "g", "servings": 60, "price": 899, "stock": 40 },
+      { "sku": "CR600G", "flavor": "Unflavored", "size": 600, "unit": "g", "servings": 120, "price": 1499, "stock": 25 }
+    ],
+    "stockByFlavor": {
+      "Unflavored": 65
+    },
+    "stock": 65
+  },
+  {
+    "id": "pre-workout",
+    "name": "Gold Standard Pre-Workout",
+    "brand": "Optimum Nutrition",
+    "description": "Energy & focus enhancer before training sessions.",
+    "price": 1199,
+    "currency": "EGP",
+    "rating": 4.5,
+    "reviewsCount": 560,
+    "ratingSnapshot": { "5": 350, "4": 120, "3": 60, "2": 20, "1": 10 },
+    "type": "Powder",
+    "category": "Pre-Workout",
+    "flavors": ["Fruit Punch", "Green Apple"],
+    "images": [
+      "/images/products/preworkout-front.jpg",
+      "/images/products/preworkout-side.jpg"
+    ],
+    "benefits": [
+      "175mg caffeine per serving",
+      "3g creatine monohydrate",
+      "1.5g beta-alanine"
+    ],
+    "suggestedUse": "Mix 1 scoop with 250 ml water 20–30 minutes before training.",
+    "nutritionalInfo": {
+      "servingSize": "11g (1 scoop)",
+      "protein": 0,
+      "carbs": 3,
+      "fat": 0,
+      "calories": 20
+    },
+    "formats": [
+      { "sku": "PWO_FP_30", "flavor": "Fruit Punch", "size": 30, "unit": "servings", "servings": 30, "price": 1199, "stock": 28 },
+      { "sku": "PWO_GA_30", "flavor": "Green Apple", "size": 30, "unit": "servings", "servings": 30, "price": 1199, "stock": 21 }
+    ],
+    "stockByFlavor": {
+      "Fruit Punch": 28,
+      "Green Apple": 21
+    },
+    "stock": 49
+  },
+  {
+    "id": "opti-men",
+    "name": "Opti-Men Multivitamin",
+    "brand": "Optimum Nutrition",
+    "description": "Comprehensive multivitamin for active men with 75+ ingredients.",
+    "price": 699,
+    "currency": "EGP",
+    "rating": 4.4,
+    "reviewsCount": 720,
+    "ratingSnapshot": { "5": 500, "4": 180, "3": 70, "2": 20, "1": 10 },
+    "type": "Tablets & Capsules",
+    "category": "Multivitamin",
+    "flavors": [],
+    "images": ["/images/products/opti-men-front.jpg"],
+    "benefits": [
+      "75+ active vitamins and minerals",
+      "Supports immune health",
+      "Supports metabolism"
+    ],
+    "suggestedUse": "Take 3 tablets daily with meals.",
+    "nutritionalInfo": {
+      "servingSize": "3 tablets",
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "calories": 0
+    },
+    "formats": [
+      { "sku": "OPTI1", "flavor": "", "size": 1, "unit": "bottle", "servings": 30, "price": 699, "stock": 200 }
+    ],
+    "stockByFlavor": {},
+    "stock": 200
+  },
+  {
+    "id": "amino-energy",
+    "name": "Essential Amino Energy",
+    "brand": "Optimum Nutrition",
+    "description": "Energy & recovery formula with amino acids and caffeine.",
+    "price": 1349,
+    "currency": "EGP",
+    "rating": 4.6,
+    "reviewsCount": 640,
+    "ratingSnapshot": { "5": 520, "4": 220, "3": 100, "2": 20, "1": 10 },
+    "type": "Powder",
+    "category": "Amino",
+    "flavors": ["Blue Raspberry", "Fruit Fusion"],
+    "images": [
+      "/images/products/amino-front.jpg",
+      "/images/products/amino-side.jpg"
+    ],
+    "benefits": ["Supports recovery", "Boosts focus & energy", "100mg natural caffeine"],
+    "suggestedUse": "Mix 2 scoops with 300 ml water before or during training.",
+    "nutritionalInfo": {
+      "servingSize": "9g (2 scoops)",
+      "protein": 5,
+      "carbs": 1,
+      "fat": 0,
+      "calories": 10
+    },
+    "formats": [
+      { "sku": "AMINO_BR_30", "flavor": "Blue Raspberry", "size": 30, "unit": "servings", "servings": 30, "price": 1349, "stock": 25 },
+      { "sku": "AMINO_FF_30", "flavor": "Fruit Fusion",   "size": 30, "unit": "servings", "servings": 30, "price": 1349, "stock": 18 }
+    ],
+    "stockByFlavor": {
+      "Blue Raspberry": 25,
+      "Fruit Fusion": 18
+    },
+    "stock": 43
+  },
+  {
+    "id": "bcaa-5000",
+    "name": "BCAA 5000 Powder",
+    "brand": "Optimum Nutrition",
+    "description": "Essential branched-chain amino acids for muscular recovery.",
+    "price": 999,
+    "currency": "EGP",
+    "rating": 4.5,
+    "reviewsCount": 450,
+    "ratingSnapshot": { "5": 300, "4": 100, "3": 30, "2": 15, "1": 5 },
+    "type": "Powder",
+    "category": "Amino",
+    "flavors": ["Watermelon", "Lemon Lime"],
+    "images": ["/images/products/bcaa-front.jpg"],
+    "benefits": ["5g BCAAs per serve", "2:1:1 ratio of Leucine/Isoleucine/Valine"],
+    "suggestedUse": "Mix 1 scoop with 250 ml water after training.",
+    "nutritionalInfo": {
+      "servingSize": "5g (1 scoop)",
+      "protein": 5,
+      "carbs": 0,
+      "fat": 0,
+      "calories": 20
+    },
+    "formats": [
+      { "sku": "BCAA_WM_30", "flavor": "Watermelon", "size": 30, "unit": "servings", "servings": 30, "price": 999, "stock": 20 },
+      { "sku": "BCAA_LL_30", "flavor": "Lemon Lime",   "size": 30, "unit": "servings", "servings": 30, "price": 999, "stock": 14 }
+    ],
+    "stockByFlavor": {
+      "Watermelon": 20,
+      "Lemon Lime": 14
+    },
+    "stock": 34
+  },
+  {
+    "id": "serious-mass",
+    "name": "Serious Mass Gainer",
+    "brand": "Optimum Nutrition",
+    "description": "High-calorie weight gainer to support muscle growth.",
+    "price": 2899,
+    "currency": "EGP",
+    "rating": 4.3,
+    "reviewsCount": 980,
+    "ratingSnapshot": { "5": 650, "4": 200, "3": 80, "2": 30, "1": 20 },
+    "type": "Powder",
+    "category": "Mass Gainer",
+    "flavors": ["Chocolate", "Vanilla"],
+    "images": ["/images/products/mass-front.jpg"],
+    "benefits": [
+      "50g protein per serving",
+      "Carbs for recovery",
+      "1250 calories per serving"
+    ],
+    "suggestedUse": "Mix 2 scoops with 700 ml milk post workout.",
+    "nutritionalInfo": {
+      "servingSize": "334g (2 scoops)",
+      "protein": 50,
+      "carbs": 250,
+      "fat": 5,
+      "calories": 1250
+    },
+    "formats": [
+      { "sku": "MASS_CHOC_2", "flavor": "Chocolate", "size": 2, "unit": "lb", "servings": 5, "price": 1799, "stock": 10 },
+      { "sku": "MASS_VAN_2",  "flavor": "Vanilla",   "size": 2, "unit": "lb", "servings": 5, "price": 1799, "stock": 8 }
+    ],
+    "stockByFlavor": {
+      "Chocolate": 10,
+      "Vanilla": 8
+    },
+    "stock": 18
+  },
+  {
+    "id": "power-protein-bar",
+    "name": "Power Protein Crisp Bar",
+    "brand": "ON",
+    "description": "High-protein, crunchy bar with low sugar for snacking.",
+    "price": 89,
+    "currency": "EGP",
+    "rating": 4.4,
+    "reviewsCount": 540,
+    "ratingSnapshot": { "5": 350, "4": 110, "3": 50, "2": 20, "1": 10 },
+    "type": "Snacks",
+    "category": "Protein",
+    "flavors": ["Chocolate Brownie", "Peanut Butter"],
+    "images": ["/images/products/bar-front.jpg"],
+    "benefits": ["20g protein per bar", "Delicious and crunchy", "Low sugar"],
+    "suggestedUse": "Enjoy as a snack any time of day.",
+    "nutritionalInfo": {
+      "servingSize": "1 bar (65g)",
+      "protein": 20,
+      "carbs": 22,
+      "fat": 7,
+      "calories": 230
+    },
+    "formats": [
+      { "sku": "BAR_CB_1", "flavor": "Chocolate Brownie",  "size": 1,  "unit": "bar",  "servings": 1,  "price": 89, "stock": 120 },
+      { "sku": "BAR_CB_12", "flavor": "Chocolate Brownie", "size": 12, "unit": "bars", "servings": 12, "price": 999, "stock": 30 },
+      { "sku": "BAR_PB_1", "flavor": "Peanut Butter", "size": 1,  "unit": "bar", "servings": 1,  "price": 89, "stock": 90 },
+      { "sku": "BAR_PB_12", "flavor": "Peanut Butter", "size": 12, "unit": "bars", "servings": 12, "price": 999, "stock": 22 }
+    ],
+    "stockByFlavor": {
+      "Chocolate Brownie": 150,
+      "Peanut Butter": 112
+    },
+    "stock": 262
+  }
+]
