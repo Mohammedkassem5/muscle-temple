@@ -12,7 +12,7 @@ import {
 } from "firebase/firestore";
 import { useNavigate, Link } from "react-router-dom";
 import toast from "react-hot-toast";
-import "./Checkout.css";
+import "./checkout.css";
 
 export default function Checkout() {
   const [user, setUser] = useState(null);

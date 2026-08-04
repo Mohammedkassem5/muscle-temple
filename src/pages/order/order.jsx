@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { doc, getDoc } from "firebase/firestore";
 import { db } from "../../lib/firebase";
-import "./Order.css";
+import "./order.css";
 
 export default function OrderConfirmation() {
   const { id } = useParams();
