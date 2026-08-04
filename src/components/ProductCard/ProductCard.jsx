@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { collection, getDocs, doc } from "firebase/firestore";
 import { db } from "../../lib/firebase";
+import { getAssetUrl } from "../../utils/assets";
 import "./ProductCard.css";
 
 export default function ProductCard5({ product }) {
@@ -39,7 +40,7 @@ export default function ProductCard5({ product }) {
   return (
     <Link to={`/product/${product.id}`} className="product-card5">
       <img
-        src={product.images?.[0] || "/images/placeholder.png"}
+        src={getAssetUrl(product.images?.[0])}
         alt={product.name}
       />
 

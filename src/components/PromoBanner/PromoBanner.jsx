@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { getAssetUrl } from "../../utils/assets";
 import "./PromoBanner.css";
 
 export default function PromoBanner() {
@@ -7,7 +8,7 @@ export default function PromoBanner() {
   return (
     <section className="promo-banner">
       <div className="promo-image">
-        <img src="/images/promo-banner.jpg" alt="Supplements Promo" />
+        <img src={getAssetUrl("/images/promo-banner.jpg")} alt="Supplements Promo" />
       </div>
 
       <div className="promo-content">

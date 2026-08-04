@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { doc, getDoc } from "firebase/firestore";
 import { db } from "../../lib/firebase";
+import { getAssetUrl } from "../../utils/assets";
 import "./order.css";
 
 export default function OrderConfirmation() {
@@ -45,7 +46,7 @@ export default function OrderConfirmation() {
               <div className="ord-items">
                 {order.items?.map((it, i) => (
                   <div className="ord-item" key={i}>
-                    <img src={it.image || "/images/placeholder.png"} alt={it.name} />
+                    <img src={getAssetUrl(it.image)} alt={it.name} />
                     <div className="ord-info">
                       <div className="ord-name">{it.name}</div>
                       <div className="ord-meta">Size: {it.size || "N/A"}</div>

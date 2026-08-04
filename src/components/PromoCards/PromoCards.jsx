@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { getAssetUrl } from "../../utils/assets";
 import "./PromoCards.css";
 
 export default function PromoCards() {
@@ -7,7 +8,7 @@ export default function PromoCards() {
       {/* Creatine Card */}
       <Link to="/creatine" className="promo-card">
         <img
-          src="/images/creatine-plus.png"
+          src={getAssetUrl("/images/creatine-plus.png")}
           alt="Creatine Promo"
           className="promo-bg"
         />
@@ -15,7 +16,7 @@ export default function PromoCards() {
 
       <Link to="/protein-calculator" className="promo-card">
         <img
-          src="/images/protein-calculator.png"
+          src={getAssetUrl("/images/protein-calculator.png")}
           alt="Protein Calculator Promo"
           className="promo-bg"
         />

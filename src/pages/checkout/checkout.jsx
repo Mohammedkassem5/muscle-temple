@@ -12,6 +12,7 @@ import {
 } from "firebase/firestore";
 import { useNavigate, Link } from "react-router-dom";
 import toast from "react-hot-toast";
+import { getAssetUrl } from "../../utils/assets";
 import "./checkout.css";
 
 export default function Checkout() {
@@ -521,7 +522,7 @@ export default function Checkout() {
                   <div className="sum-row" key={it.id}>
                     <div className="sum-item">
                       <div className="sum-thumb">
-                        <img src={it.image || "/images/placeholder.png"} alt={it.name} />
+                        <img src={getAssetUrl(it.image)} alt={it.name} />
                       </div>
                       <div className="sum-info">
                         <div className="sum-name">{it.name}</div>

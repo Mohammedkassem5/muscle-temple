@@ -12,6 +12,7 @@ import {
 import { db, auth } from "../../lib/firebase";
 import { onAuthStateChanged } from "firebase/auth";
 import toast from "react-hot-toast";
+import { getAssetUrl } from "../../utils/assets";
 import "./ProductDetails.css";
 
 export default function ProductDetails() {
@@ -209,12 +210,12 @@ export default function ProductDetails() {
                 className={`thumb2 ${i === mainImgIdx2 ? "active" : ""}`}
                 onClick={() => setMainImgIdx2(i)}
               >
-                <img src={src} alt={`${product.name} ${i + 1}`} />
+                <img src={getAssetUrl(src)} alt={`${product.name} ${i + 1}`} />
               </button>
             ))}
           </div>
           <div className="main-img2">
-            <img src={product.images?.[mainImgIdx2]} alt={product.name} />
+            <img src={getAssetUrl(product.images?.[mainImgIdx2])} alt={product.name} />
           </div>
         </div>
 
@@ -422,7 +423,7 @@ export default function ProductDetails() {
             {related2.map((p) => (
               <Link to={`/product/${p.id}`} key={p.id} className="rel-card2">
                 <div className="rel-img2">
-                  <img src={p.images?.[0]} alt={p.name} />
+                  <img src={getAssetUrl(p.images?.[0])} alt={p.name} />
                 </div>
                 <div className="rel-name2">{p.name}</div>
                 <div className="rel-stars2">
@@ -447,7 +448,7 @@ export default function ProductDetails() {
             <h2 className="modal-title">✔ Added to your cart</h2>
 
             <div className="modal-content">
-              <img src={product.images?.[0]} alt={product.name} className="modal-img" />
+              <img src={getAssetUrl(product.images?.[0])} alt={product.name} className="modal-img" />
               <div>
                 <h3 className="modal-product">{product.name}</h3>
                 <p>Size: {product.size || "N/A"}</p>

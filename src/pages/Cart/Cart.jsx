@@ -11,6 +11,7 @@ import {
   getDoc,
 } from "firebase/firestore";
 import { Link, useNavigate } from "react-router-dom";
+import { getAssetUrl } from "../../utils/assets";
 import "./Cart.css";
 
 export default function Cart() {
@@ -150,7 +151,7 @@ export default function Cart() {
               return (
                 <div className="cart-row" key={it.id}>
                   <div className="cart-item">
-                    <img src={it.image || "/images/placeholder.png"} alt={it.name} />
+                    <img src={getAssetUrl(it.image)} alt={it.name} />
                     <div className="cart-item-info">
                       <Link to={`/product/${it.productId || it.id}`} className="cart-item-name">
                         {it.name}

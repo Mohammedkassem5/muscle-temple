@@ -4,6 +4,8 @@ import PromoCards from "../../components/PromoCards/PromoCards";
 import PromoBanner from "../../components/PromoBanner/PromoBanner";
 
 
+import { getAssetUrl } from "../../utils/assets";
+
 export default function Home() {
   return (
     <div className="home">
@@ -11,7 +13,7 @@ export default function Home() {
       <section className="hero">
         <img
           className="hero-image"
-          src="/images/hero-banner.jpg"
+          src={getAssetUrl("/images/hero-banner.jpg")}
           alt="Supplements Banner"
         />
 
